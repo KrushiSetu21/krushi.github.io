@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Krushi Setu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1 id="title">Krushi Setu</h1>
+<select id="languageSwitcher">
+<option value="en">English</option>
+<option value="hi">हि हि न्दी</option>
+<option value="mr">मराठी</option>
+</select>
+</header>
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('schemes')">Schemes</button>
+<button onclick="showPage('register')">Register</button>
+</nav>
+<main>
+<!-- Home Page -->
+<section id="homePage">
+<h2 id="welcome">Welcome Farmers!</h2>
+<p id="intro">Here you can find all government schemes in one place.</p>
+<h3 id="latestSchemesTitle">Latest Government Schemes</h3>
+<marquee direction="up" scrollamount="3" height="150px" id="latestSchemes"></marquee>
+</section>
+<!-- Schemes Page -->
+<section id="schemesPage" style="display:none;">
+<h2 id="schemesTitle">Government Schemes</h2>
+<div id="schemesList"></div>
+</section>
+<!-- Register Page -->
+<section id="registerPage" style="display:none;">
+<h2 id="registerTitle">Farmer Registration</h2>
+<form id="registerForm">
+<label id="nameLabel">Name:</label>
+<input type="text" id="farmerName" required><br><br>
+<label id="phoneLabel">Phone Number:</label>
+<input type="tel" id="farmerPhone" required><br><br>
+<label id="stateLabel">Select State:</label>
+<select id="farmerState" size="5">
+<option>Maharashtra</option>
+<option>Gujarat</option>
+<option>Punjab</option>
+<option>Haryana</option>
+<option>Uttar Pradesh</option>
+<option>Madhya Pradesh</option>
+<option>Rajasthan</option>
+<option>Bihar</option>
+<option>West Bengal</option>
+<option>Karnataka</option>
+</select><br><br>
+<button type="submit" id="submitBtn">Register</button>
+</form>
+</section>
+</main>
+<footer>
+<p> |PRATIK PAWAR|</p>
+</footer>
+<!-- Firebase SDKs -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js"></script>
+<!-- Your script -->
+<script src="script.js"></script>
+</body>
+</html>
